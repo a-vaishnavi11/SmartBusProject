@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Flask / App secrets
+instance/
+.env
+config_local.py
+
+# Database
+*.db
+*.sqlite3
+*.sql.bak
+
+# ML models (large binaries – store via Git LFS if needed)
+ml/models/*.pkl
+ml/models/*.joblib
+
+# Generated reports (large files)
+*.docx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+logs/
+
+# Node (if any frontend tooling)
+node_modules/
